@@ -15,9 +15,9 @@ import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 public class ModBlocks {
     
     public static final Block CHESSGAMITE_BLOCK = registerBlock("chessgamite_block", 
-        new Block(AbstractBlock.Settings.create().strength(8.0F, 1200.0F).requiresTool().sounds(BlockSoundGroup.WOOD)));
+        new Block(AbstractBlock.Settings.create().strength(5.0F, 25.0F).requiresTool().sounds(BlockSoundGroup.WOOD)));
     public static final Block CHESSGAMITE_ORE = registerBlock("chessgamite_ore", 
-        new Block(AbstractBlock.Settings.create().strength(13.0F, 1200.0F).requiresTool().sounds(BlockSoundGroup.WOOD)));
+        new Block(AbstractBlock.Settings.create().strength(4.5F, 22.5F).requiresTool().sounds(BlockSoundGroup.WOOD)));
 
     private static Block registerBlock(String name, Block block) {
         registerBlockItem(name, block);
